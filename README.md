@@ -2,6 +2,10 @@
 
 Material interativo de construções geométricas com régua e compasso: 11 aulas, 44 etapas animadas e apostila em PDF.
 
+## Acesse o site
+
+[**Abrir o Laboratório de Geometria**](https://laboratorio-geometria.vercel.app)
+
 ## Executar
 
 Abra `index.html` em um navegador moderno. O material é estático e funciona sem instalação de dependências.
