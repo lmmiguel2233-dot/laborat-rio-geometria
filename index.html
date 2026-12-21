@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#122d43">
+<title>Laboratório de Geometria · Régua e Compasso</title>
+<meta name="description" content="Aprenda a construir figuras geométricas e ângulos com régua e compasso, passo a passo.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="brand">
+    <div class="brand-mark" aria-hidden="true"><span>△</span></div>
+    <div><div class="brand-name">Laboratório de Geometria</div><div class="brand-sub">Régua e compasso</div></div>
+  </div>
+  <a class="pdf-link" href="apostila.pdf" download="material_apoio_construcoes_geometricas.pdf"><span aria-hidden="true">↓</span> Apostila em PDF</a>
+</header>
+<div class="shell">
+  <aside class="sidebar" aria-label="Construções disponíveis">
+    <div class="side-title"><h2>Construções</h2><span>11 aulas</span></div>
+    <div id="lessonNav" class="lesson-nav"></div>
+    <div class="side-foot"><strong>Instrumentos</strong><p>Régua para segmentos e compasso para transportar medidas e traçar arcos.</p></div>
+  </aside>
+  <main>
+    <div class="mobile-menu"><label for="mobileSelect">Escolha a construção</label><select id="mobileSelect"></select></div>
+    <section class="heading">
+      <div class="crumb" id="lessonSection">Figuras planas</div>
+      <h1 id="lessonTitle">Triângulo equilátero</h1>
+      <p id="lessonDescription"></p>
+    </section>
+    <section class="workbench" aria-label="Animação da construção">
+      <div class="diagram-card">
+        <div class="diagram-top">
+          <div class="diagram-title"><span class="tool-symbol" aria-hidden="true">✎</span> Prancheta de construção</div>
+          <label class="toggle"><input id="showTools" type="checkbox" checked><span>Instrumentos</span></label>
+        </div>
+        <div class="canvas-wrap" id="canvasWrap">
+          <canvas id="board" aria-label="Desenho geométrico animado" role="img"></canvas>
+          <div class="tool-tag" id="toolTag" aria-hidden="true"><span class="tool-dot"></span><span id="toolName">Régua</span></div>
+          <button class="screen-btn" id="fullBtn" type="button" aria-label="Ampliar prancheta" title="Ampliar prancheta">⛶</button>
+        </div>
+        <div class="legend" aria-label="Legenda">
+          <span><i class="sample line"></i> Linha</span>
+          <span><i class="sample arc"></i> Arco do compasso</span>
+          <span><i class="sample result"></i> Resultado</span>
+        </div>
+        <div class="player">
+          <div class="timeline-block">
+            <div class="timeline-labels"><span id="timeLabel">Passo 1 de 4</span><span id="percentage">0%</span></div>
+            <input id="timeline" aria-label="Progresso da animação" type="range" min="0" max="1000" step="1" value="0">
+            <div id="stepTicks" class="ticks"></div>
+          </div>
+          <div class="buttons">
+            <button class="icon-btn" id="restartBtn" type="button" aria-label="Reiniciar construção" title="Reiniciar construção">↺</button>
+            <button class="nav-btn" id="previousBtn" type="button" aria-label="Passo anterior"><span aria-hidden="true">⏮</span><span class="nav-text"> Anterior</span></button>
+            <button class="play-btn" id="playBtn" type="button"><span aria-hidden="true" id="playGlyph">▶</span><span id="playText">Reproduzir</span></button>
+            <button class="nav-btn" id="nextBtn" type="button" aria-label="Próximo passo"><span class="nav-text">Próximo </span><span aria-hidden="true">⏭</span></button>
+            <label class="speed"><span>Velocidade</span><select aria-label="Velocidade de reprodução" id="speedSelect"><option value=".5">0,5×</option><option value="1" selected>1×</option><option value="1.5">1,5×</option><option value="2">2×</option></select></label>
+          </div>
+        </div>
+      </div>
+      <div class="instruction-card">
+        <div class="step-header"><span class="step-pill" id="stepPill">PASSO 1 / 4</span><button class="repeat-btn" id="repeatBtn" type="button" title="Repetir etapa">↺ Repetir</button></div>
+        <div class="instruction-main" aria-live="polite" aria-atomic="true"><h2 id="stepTitle"></h2><p id="stepDescription"></p></div>
+        <div class="steps-title">Etapas da construção</div>
+        <ol id="stepList" class="step-list"></ol>
+        <div class="check-card"><span class="check-mark" aria-hidden="true">✓</span><div><h3>Para conferir</h3><p id="lessonCheck"></p></div></div>
+      </div>
+    </section>
+    <div class="lesson-footer"><span><kbd>Espaço</kbd> reproduzir/pausar · <kbd>←</kbd> <kbd>→</kbd> etapas</span><button id="nextLessonBtn" class="next-lesson" type="button">Próxima construção</button></div>
+  </main>
+</div>
+<noscript>Ative o JavaScript do navegador para usar as animações.</noscript>
+<script src="lessons.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
